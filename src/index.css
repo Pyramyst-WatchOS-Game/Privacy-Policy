@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('./assets/fonts/SF-Pro-Display-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('./assets/fonts/SF-Pro-Display-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'SF Pro Text';
+  src: url('./assets/fonts/SF-Pro-Text-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-primary: #C28B47; 
+  --color-primary-hover: #8B5A2B; 
+  --color-light-bg: #F7E5B7; 
+  --color-light-text: #2A1A0A; 
+  --color-light-surface: #E2C890; 
+  --color-light-border: #C28B47; 
+  --color-dark-bg: #4B2E0F; 
+  --color-dark-text: #FFF8E7; 
+  --color-dark-surface: #8B5A2B; 
+  --color-dark-border: #C28B47; 
+  --color-accent-error: #fc5543; 
+  --color-accent-success: #a7f3d0;
+  --color-gray-50: #fdf6e3; 
+  --color-gray-100: #f7e5b7; 
+  --color-gray-200: #e2c890; 
+  --color-gray-300: #c28b47; 
+  --color-gray-400: #a06b2c; 
+  --color-gray-500: #8b5a2b; 
+  --color-gray-600: #6a3f17; 
+  --color-gray-700: #4b2e0f; 
+  --color-gray-800: #2f1c08; 
+  --color-gray-900: #1a0e04; 
+  --color-red-50: #fef2f2;
+  --color-red-500: #ef4444;
+  --color-red-600: #dc2626;
+  --font-family-sans: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-serif: "SF Pro Text", Georgia, serif;
+  --transition-timing-function-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-duration-300: 300ms;
+}
+
+
+body {
+  background-color: var(--color-light-bg);
+  color: var(--color-light-text);
+  font-family: var(--font-family-sans);
+  transition: background-color var(--transition-duration-300) var(--transition-timing-function-in-out),
+              color var(--transition-duration-300) var(--transition-timing-function-in-out);
+}
+
+.dark body {
+  background-color: var(--color-dark-bg);
+  color: var(--color-dark-text);
+}
+
+.bg-surface {
+  background-color: var(--color-light-surface);
+}
+
+.dark .bg-surface {
+  background-color: var(--color-dark-surface);
+}
+
+.border-default {
+  border-color: var(--color-light-border);
+}
+
+.dark .border-default {
+  border-color: var(--color-dark-border);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-primary-hover {
+  color: var(--color-primary-hover);
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.bg-primary-light {
+  background-color: var(--color-red-50);
+}
+
+.dark .bg-primary-light {
+  background-color: rgba(119, 43, 43, 0.1);
+}
+
+.border-primary {
+  border-color: var(--color-primary);
+}
